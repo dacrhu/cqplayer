@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=CQ Player
+GenericName=Radio Audio Player
+Comment=Play pre-recorded audio to your radio: 8 slots, recording, CAT/VOX PTT, master compressor
+Exec=cqplayer
+Icon=cqplayer
+Categories=HamRadio;AudioVideo;Audio;
+Terminal=false
+StartupNotify=true

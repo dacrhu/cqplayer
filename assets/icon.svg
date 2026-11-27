@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="48" fill="#2c3e50"/>
+  <circle cx="128" cy="128" r="86" fill="#34495e"/>
+  <!-- play triangle -->
+  <path d="M108 88 L108 168 L176 128 Z" fill="#2ecc71"/>
+  <!-- transmit / signal arcs -->
+  <path d="M196 78 a70 70 0 0 1 0 100" fill="none" stroke="#f1c40f" stroke-width="10" stroke-linecap="round"/>
+  <path d="M212 58 a100 100 0 0 1 0 140" fill="none" stroke="#f39c12" stroke-width="10" stroke-linecap="round"/>
+</svg>

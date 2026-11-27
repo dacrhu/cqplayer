@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cqplayer"
+dynamic = ["version"]
+description = "CQ Player -- pre-recorded audio player for radio amateurs"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "PySide6",
+    "numpy",
+    "scipy",
+    "sounddevice",
+    "soundfile",
+    "pyserial",
+]
+
+[project.scripts]
+cqplayer = "cqplayer.app:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[tool.hatch.version]
+# Single source of truth for the app version -- see src/cqplayer/__init__.py.
+path = "src/cqplayer/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cqplayer"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
